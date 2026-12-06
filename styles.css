@@ -202,7 +202,7 @@ button { cursor: none; }
     justify-content: space-between;
     height: 72px;
 }
-.nav-logo img { height: 44px; width: auto; }
+.nav-logo img { height: 64px; width: auto; }
 .nav-center { flex: 1; display: flex; justify-content: center; }
 .nav-menu { display: flex; gap: 4px; }
 .nav-link {
